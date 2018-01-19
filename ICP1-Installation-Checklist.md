@@ -119,7 +119,6 @@
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/brackets.png)     
 
 
-![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/brackets2.png)     
 
 
 
