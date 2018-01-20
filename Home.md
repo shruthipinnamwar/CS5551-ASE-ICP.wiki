@@ -1,8 +1,12 @@
-Name : Shruthi Pinnamwar
-Class Id : 27
-Mail-id : spdb6@mail.umkc.edu
-Professor : Yung Yung Lee
-MyGithub
+
+***
+
+## Name : Shruthi Pinnamwar
+## Class Id : 27
+## Mail-id : spdb6@mail.umkc.edu
+## Professor : Lee, Yugyung 
+
+***
 
 
 # Welcome to the CS5551-ASE-ICP wiki!
