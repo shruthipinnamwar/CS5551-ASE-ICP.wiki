@@ -1,4 +1,4 @@
-# ICP1-Installation checklist
+# ICP2
 ## Tutorial/In-Class-Programming2        
 ## Weather Application using Bootstrap   
 
