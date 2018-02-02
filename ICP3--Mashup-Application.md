@@ -1,7 +1,7 @@
 # ICP-3
 # Nutrition analysis/Text to Speech App(Mashup)
 ### Sign up for Edamam and Watson API's to generate respective keys IDs and passwords
-### Used Edamam Nutrition Analysis Api for nutrition data and Watson Text to Speech Api for hearing the input from the app
+### Created A mashup Application and used Edamam Nutrition Analysis Api for nutrition data and Watson Text to Speech Api for hearing the input from the app
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/Capture1.PNG)
 
 ***
