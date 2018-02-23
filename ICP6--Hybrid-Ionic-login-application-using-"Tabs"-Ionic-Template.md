@@ -9,7 +9,7 @@
 ### 4.Edit the www/pages/home to include registeration page
 ### 5.$ cd myApp
 ### 6. To test on web "$ ionic serve"
-
+## Code : [Registeration Page](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/about.html) and [Login Page](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/home.html)
 # 1.Login Page with [ username, password] fields and [login] button
 ***
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/Capture3.PNG)
@@ -22,4 +22,3 @@
 ***
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/Capture2.PNG)
 ## References : https://ionicframework.com/docs/intro/tutorial/ and https://devdactic.com/login-ionic-2/
-
