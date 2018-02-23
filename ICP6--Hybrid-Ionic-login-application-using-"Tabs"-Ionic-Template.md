@@ -27,4 +27,4 @@
 ***
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/Capture2.PNG)
 
-Partner's wiki : Bhargavi Siddipeta https://github.com/BhargaviSiddipeta/InClassProgramming_6/wiki
+## Partner's wiki : Bhargavi Siddipeta https://github.com/BhargaviSiddipeta/InClassProgramming_6/wiki
