@@ -1,11 +1,24 @@
 # ICP -7 Firebase Saving Image for a user
 
+***
+
 # Goal:
-### Create your own firebase account enable authentication using email and password 
+### 1.Create your own firebase account enable authentication using email and password 
 ### 2.Make changes to the code to save image to the users respective account such that when he login again it should display the previously stored images
+
+***
 
 # Implementation
 ### This application lets user to save image to the respective firebase account.
+
+***
+# References : [here](https://www.youtube.com/watch?v=mSi7bNk4ySM) and [here](https://stackoverflow.com/questions/13955813/how-to-store-and-view-images-on-firebase) and [here](https://firebase.google.com/docs/storage/)
+
+
+***
+
+
+
 
 # Steps:
 ## 1.Create a firebase account .
@@ -61,27 +74,6 @@
 
 
 
-# References : [here](https://www.youtube.com/watch?v=mSi7bNk4ySM) and [here](https://stackoverflow.com/questions/13955813/how-to-store-and-view-images-on-firebase) and [here](https://firebase.google.com/docs/storage/)
-
-
-
-
-
-
-### Register and login using the firebase account.
-
-
-
-
-
-
-### Run the following commands at ionic
-
-
-
-
-### Deploy the application on android/IOS device.
-### 6.Click pictures from the camera plugin,Images are stored in the device
 
 
 
