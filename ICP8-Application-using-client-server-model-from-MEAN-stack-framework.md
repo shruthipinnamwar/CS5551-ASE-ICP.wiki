@@ -6,13 +6,13 @@
 # References : http://numbersapi.com/
 ***
 # Implementation Steps : 
-## command prompt and type “npm” or “npm-v” to check the installation
-## Open terminal -> Go to your project folder -> node main.jsGo to browser -> type http://127.0.0.1:8081/
-## Check npm version" npm–version"
-## Open terminal -> Go to your project folder -> node main.jsGo to browser -> type http://127.0.0.1:8081/index.html
-## Install Request "npminstall request"
-## Install Express "$npm install express--save"
-## Open terminal -> Go to your project folder -> node rest.js
+## Step1:command prompt and type “npm” or “npm-v” to check the installation
+## Step2:Open terminal -> Go to your project folder -> node main.jsGo to browser -> type http://127.0.0.1:8081/
+## Step3:Check npm version" npm–version"
+## Step4:Open terminal -> Go to your project folder -> node main.jsGo to browser -> type http://127.0.0.1:8081/index.html
+## Step5:Install Request "npminstall request"
+## Step6:Install Express "$npm install express--save"
+## Step7:Open terminal -> Go to your project folder -> node rest.js
 
 ***
 
@@ -28,4 +28,10 @@
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/code1.PNG)
 ***
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/code2.PNG)
+***
+
+# Command Line
+![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/cmd1.PNG)
+***
+![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/cmd2.PNG)
 ***
