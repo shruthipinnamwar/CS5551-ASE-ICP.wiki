@@ -26,3 +26,4 @@
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/cons3.PNG)
 ![](https://github.com/shruthipinnamwar/CS5551-ASE-ICP/blob/master/cons4.PNG)
 
+## Partner's wiki: Bhargavi Reddy Siddipeta. Class id 37 https://github.com/BhargaviSiddipeta/InClassProgramming_9/wiki
