@@ -1,30 +1,30 @@
 Welcome to the InClassProgramming_10 wiki!
 
 
-## AIM 
+# AIM 
 
-To add any web service to the existing source code and deploy it to the cloud.
+### To add any web service to the existing source code and deploy it to the cloud.
 
-## IMPLEMENTATION
+# IMPLEMENTATION
 
 ### STEPS 
 
 
-1. Create a Heroku account on www.heroku.com
+### 1. Create a Heroku account on www.heroku.com
 
 
 
-2. Download and install Heroku-CLI.
+### 2. Download and install Heroku-CLI.
 
 
-3. After installation, verify the same by the below commands on the command prompt
+### 3. After installation, verify the same by the below commands on the command prompt
 
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_10/blob/master/Documentation/7.PNG)
 
 
-4. Invoke weather web service on MainController.js and display the result on index.html.
+### 4. Invoke weather web service on MainController.js and display the result on index.html.
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_10/blob/master/Documentation/5.PNG)
@@ -35,7 +35,7 @@ To add any web service to the existing source code and deploy it to the cloud.
 
 
 
-5. Follow the below commands for the application deployment on heroku
+### 5. Follow the below commands for the application deployment on heroku
 
 
 
@@ -47,7 +47,7 @@ To add any web service to the existing source code and deploy it to the cloud.
 
 
 
-### RESULT
+# RESULT
 
 
 
@@ -56,4 +56,4 @@ To add any web service to the existing source code and deploy it to the cloud.
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_10/blob/master/Documentation/4.PNG)
 
-Partner's WIki : Bhargavi Reddy SIddipeta, Class id 37 https://github.com/BhargaviSiddipeta/InClassProgramming_10/wiki
+### Partner's WIki : Bhargavi Reddy SIddipeta, Class id 37 https://github.com/BhargaviSiddipeta/InClassProgramming_10/wiki
