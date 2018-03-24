@@ -55,3 +55,5 @@ To add any web service to the existing source code and deploy it to the cloud.
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_10/blob/master/Documentation/4.PNG)
+
+Partner's WIki : Bhargavi Reddy SIddipeta, Class id 37 https://github.com/BhargaviSiddipeta/InClassProgramming_10/wiki
